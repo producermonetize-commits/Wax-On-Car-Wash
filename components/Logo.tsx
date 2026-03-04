@@ -25,8 +25,8 @@ const Logo: React.FC<LogoProps> = ({ className = "", size = 120 }) => {
         <circle cx="256" cy="256" r="200" stroke="#C5A059" strokeWidth="1" opacity="0.5" />
 
         {/* Top Curved Text: WASH - WAX - POLISH */}
-        <path id="topCurve" d="M 60 256 A 196 196 0 0 1 452 256" fill="transparent" />
-        <text className="font-bold uppercase tracking-[0.25em]" fill="white" fontSize="22">
+        <path id="topCurve" d="M 40 256 A 216 216 0 0 1 472 256" fill="transparent" />
+        <text className="font-bold uppercase tracking-[0.3em]" fill="white" fontSize="20">
           <textPath href="#topCurve" startOffset="50%" textAnchor="middle">
             WASH - WAX - POLISH
           </textPath>
@@ -35,47 +35,47 @@ const Logo: React.FC<LogoProps> = ({ className = "", size = 120 }) => {
         {/* Main Brand: WAX-ON */}
         <text
           x="50%"
-          y="225"
+          y="200"
           dominantBaseline="middle"
           textAnchor="middle"
           fill="white"
           className="font-black"
-          fontSize="100"
+          fontSize="110"
           letterSpacing="-0.04em"
         >
           WAX-ON
         </text>
 
         {/* Gold Divider Line */}
-        <line x1="100" y1="265" x2="412" y2="265" stroke="#C5A059" strokeWidth="3" />
+        <line x1="80" y1="256" x2="432" y2="256" stroke="#C5A059" strokeWidth="3" />
 
         {/* Subtitles: AUTO DETAILING CAR WASH */}
         <text
           x="50%"
-          y="315"
+          y="310"
           dominantBaseline="middle"
           textAnchor="middle"
           fill="white"
           className="font-bold uppercase tracking-[0.15em]"
-          fontSize="34"
+          fontSize="36"
         >
           AUTO DETAILING
         </text>
         <text
           x="50%"
-          y="365"
+          y="370"
           dominantBaseline="middle"
           textAnchor="middle"
           fill="white"
           className="font-bold uppercase tracking-[0.25em]"
-          fontSize="42"
+          fontSize="44"
         >
           CAR WASH
         </text>
 
         {/* Bottom Curved Text: LEAVE THE DIRT BEHIND */}
-        <path id="bottomCurve" d="M 60 256 A 196 196 0 0 0 452 256" fill="transparent" />
-        <text className="font-bold uppercase tracking-[0.12em]" fill="white" fontSize="24">
+        <path id="bottomCurve" d="M 40 256 A 216 216 0 0 0 472 256" fill="transparent" />
+        <text className="font-bold uppercase tracking-[0.15em]" fill="white" fontSize="22">
           <textPath href="#bottomCurve" startOffset="50%" textAnchor="middle" side="right">
             LEAVE THE DIRT BEHIND
           </textPath>

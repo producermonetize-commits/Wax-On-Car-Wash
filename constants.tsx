@@ -5,25 +5,25 @@ import { Service, Review, BusinessHours } from './types';
 
 export const SERVICES: Service[] = [
   {
-    id: 'premium-water-wash',
-    title: 'Premium Water Wash',
-    description: 'Our signature external wash using pH-balanced soaps and filtered water to ensure a spot-free, brilliant finish.',
+    id: 'exterior-only',
+    title: 'Exterior Only',
+    description: 'Full exterior wash and dry of your vehicle, plus professional tyre care for a brilliant finish.',
     icon: <Droplets className="w-6 h-6 text-brand-gold" />,
     highlights: ['Microfiber hand-dry', 'Tire shine application', 'Exterior glass polish']
   },
   {
-    id: 'steam-purification',
-    title: 'Eco-Steam Clean',
-    description: 'Advanced steam technology that sanitizes surfaces while lifting deep-seated grime without harsh chemicals.',
-    icon: <Wind className="w-6 h-6 text-brand-gold" />,
-    highlights: ['Engine bay detailing', 'Fabric sterilization', 'Eco-friendly approach']
+    id: 'in-and-out',
+    title: 'In and Out',
+    description: 'Our most popular package. A complete interior and exterior clean that restores your vehicle’s pride.',
+    icon: <Sparkles className="w-6 h-6 text-brand-gold" />,
+    highlights: ['Full interior vacuum', 'Dashboard wipe down', 'Complete exterior wash']
   },
   {
-    id: 'deep-interior',
-    title: 'Interior Deep Clean',
-    description: 'A complete interior rejuvenation focusing on every nook and cranny of your vehicle’s cabin.',
-    icon: <Sparkles className="w-6 h-6 text-brand-gold" />,
-    highlights: ['Leather conditioning', 'Deep carpet extraction', 'Odor neutralization']
+    id: 'interior-only',
+    title: 'Interior Only',
+    description: 'Focused care for your vehicle’s cabin. Thorough vacuuming and surface wipe down.',
+    icon: <Wind className="w-6 h-6 text-brand-gold" />,
+    highlights: ['Deep carpet vacuum', 'Surface disinfection', 'Odor neutralization']
   }
 ];
 
